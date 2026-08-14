@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Dukenukemadvance
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-HTML-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Dukenukemadvance&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Dukenukemadvance Header Banner" />
+
+  <h1>🚀 Dukenukemadvance</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-HTML-e34c26?style=for-the-badge" alt="Language: HTML" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/dukenukemadvance"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Dukenukemadvance** delivers a fast, responsive, and cross-platform browser experience built with **HTML** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `HTML`
@@ -32,102 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Dukenukemadvance - Play Online for Free
-
-## Overview
-Play Dukenukemadvance online for free. Unblocked and available on all devices. Experience the best Dukenukemadvance gameplay now!
-
-### Game Details & Guide
-DukenukemAdvance: A Comprehensive Guide to Success
-
-
-
-Game Overview
-
-
-DukenukemAdvance is a browser-based game developed by Dukenukem, available on popular websites such as Kongregate and AddictingGames.
-
-
-What is it?
-
-
-DukenukemAdvance is an action-platformer game that combines elements of arcade games with RPG elements. Players control Dukenukem, a young rabbit, as he navigates through levels, fighting enemies and collecting power-ups to progress through the game.
-
-
-
-How to Play
-
-
-Controls: Use the mouse or keyboard to move Dukenukem left and right, jump, and attack enemies.
-
-
-Objective: Reach the final level by defeating all bosses and collecting a set amount of power-ups.
-
-
-To control Dukenukem effectively, use the speed and jumping mechanics to navigate through levels. Use attacks strategically to take down enemies quickly and efficiently.
-
-
-
-Tips and Tricks for Success
-
-
-
-Tip 1: Learn the Level Layout
-: Familiarize yourself with the level layout to optimize your movement and attack strategy.
-
-
-
-Tip 2: Manage Your Power-Ups
-: Collect power-ups such as super speed, shield, or invincibility to turn the tide of battle in your favor.
-
-
-
-Tip 3: Focus on Boss Battles
-: Take down each boss at least once to unlock the next level and increase your score.
-
-
-
-Tip 4: Explore Each Level Carefully
-: Find hidden paths, secret areas, or power-ups that can give you an edge in the game.
-
-
-
-Why You Should Play It
-
-
-DukenukemAdvance is a fun and challenging browser-based game that offers a unique blend of action, platforming, and RPG elements. With its engaging gameplay and addictive nature, DukenukemAdvance is sure to keep you entertained for hours on end.
-
-
-
-
-DukenukemAdvance is also a great game for players who enjoy browser-based games, as it requires minimal downloads and can be played directly in their web browsers without any installations or software required.
-
-
-
-Conclusion
-
-
-With its engaging gameplay, addictive nature, and regular updates, DukenukemAdvance is an excellent choice for anyone looking to play a fun and challenging browser-based game. Don't miss out on this opportunity to experience the thrill of playing as Dukenukem and conquer the levels of DukenukemAdvance.
-
-## Technical Specifications
-- **Technology**: Unity WebGL
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
